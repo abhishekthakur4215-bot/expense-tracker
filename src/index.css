@@ -1,0 +1,52 @@
+
+@import "tailwindcss";
+
+/* Apply consistent sizing to all elements */
+* {
+  box-sizing: border-box;
+}
+
+/* Main page styling */
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #0f172a;
+  background-color: #f8fafc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Remove default browser spacing */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* React application container */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Form elements inherit the page font */
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* Buttons show a pointer on hover */
+button {
+  cursor: pointer;
+}
+
+/* Keep headings consistent */
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
